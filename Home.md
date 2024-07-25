@@ -111,4 +111,4 @@ As we can see, our save adapter file is significantly smaller than the base mode
 Ultimately, we’ll save the notebook with the adapter file to merge it with the base model in the new notebook.
 
 To save the Kaggle Notebook, click the Save Version button at the top right, select the version type as Quick Save, open the advanced setting, select Always save output when creating a Quick Save, and then press the Save button.
-![image](https://github.com/user-attachments/assets/0cf1867a-68e7-4d24-b04f-eb682b7a1860)
+
