@@ -1,4 +1,4 @@
-# Welcome to the AI Agent Age!
+# Welcome to the **AI Agent** Age!
 
 ## Fine-Tuning Llama 3 on Kaggle & Hugging Face: A Step-by-Step Guide
 We'll fine-tune Llama 3 on a dataset of patient-doctor conversations, creating a model tailored for medical dialogue.
@@ -14,5 +14,14 @@ Meta trained Llama 3 on a new mix of publicly available online data, with a toke
 
 The Llama 3 models have been released under a custom commercial license. To access the model, you need to fill out the form with your name, affiliation, and email and accept the terms and conditions. If you use different email addresses for different platforms like Kaggle and Hugging Face, you may need to fill out the form multiple times.
 
-## Fine-Tuning Llama 3
+## Fine-Tuning Llama 3 how's to
+For this tutorial, we’ll fine-tune the Llama 3 8B-Chat model using the [ruslanmv/ai-medical-chatbot](https://huggingface.co/datasets/ruslanmv/ai-medical-chatbot) dataset. The dataset contains 250k dialogues between a patient and a doctor. We’ll use the Kaggle Notebook to access this model and free GPUs.
+
+### Setting up
+Before we launch the Kaggle Notebook, fill out the [Meta download form](https://llama.meta.com/llama-downloads/) with your Kaggle email address, then go to the [Llama 3](https://www.kaggle.com/models/metaresearch/llama-3) model page on Kaggle and accept the agreement. The approval process may take one to two days.
+
+Let’s now take the following steps:
+
+1. Launch the new Notebook on Kaggle, and add the Llama 3 model by clicking the + Add Input button, selecting the Models option, and clicking on the plus + button beside the Llama 3 model. After that, select the right framework, variation, and version, and add the model.
+
 
